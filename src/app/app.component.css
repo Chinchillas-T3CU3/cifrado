@@ -1,0 +1,83 @@
+
+:host {
+  display: block;
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+  font-family: Roboto, Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+h3, h4 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+
+mat-radio-group {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+
+.bloque,
+.bloque-secundario {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  background: #fafafa;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+
+textarea {
+  width: 50%;
+  min-height: 120px;
+  display: block;
+  margin: 15px auto;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  resize: vertical;
+  font-family: monospace;
+}
+
+
+button[mat-flat-button] {
+  display: block;
+  margin: 20px auto;
+  min-width: 200px;
+}
+
+
+.boton-contenedor {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+
+@media (max-width: 768px) {
+  textarea {
+    width: 90%;
+  }
+}
+
+.area-doble {
+  width: 50%;
+  margin: 15px auto;
+  min-height: 140px;
+  display: flex;
+  align-items: stretch;
+}
+
+.area-doble textarea, .area-doble  app-bloque-encriptado, .area-doble app-bloque-desencriptado{
+  width: 100%;
+}

@@ -1,0 +1,11 @@
+textarea {
+  width: 100%;
+  min-height: 120px;
+  display: block;
+  margin: 15px auto;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  resize: vertical;
+  font-family: monospace;
+}
